@@ -3,7 +3,7 @@
 **Planned remote:** `GlobalRestitutionAlliance/asia-pk-azad-kashmir-gilgit-baltistan-master-litigation` — *not yet created; GitHub creation
 requires the workspace TRIPLE AUTHORIZATION protocol (AGENTS.md §2).*
 **Template baseline:** `latam-us-cu-cuba-master-litigation` (Cuba quality bar)
-**Status:** SCAFFOLD (Phases A-C complete; Phases D-I pending) — `Generated: 2026-12-28`
+**Status:** SCAFFOLD (Phases A-C complete; Phase D registry scaffold added 2026-12-28; D-I pending) — `Generated: 2026-12-28`
 **Track:** curr | **Naming contract:** v2 (`ops-meta-repo-registry`)
 
 ---
@@ -45,6 +45,11 @@ every located event is *potential* evidence until affirmatively excluded with lo
 rationale, and every actor cluster is wired multi-era with bidirectional cross-links.
 Full protocol: [`00_Master_Knowledge_Base/RESEARCH_PROTOCOL.md`](00_Master_Knowledge_Base/RESEARCH_PROTOCOL.md).
 Workspace-wide codification: `CUBA_BASELINE_STANDARD.md`.
+
+## Partition-Legacy Dimension (GB folded in per user decision 2026-12-28)
+
+Folded into this repo permanently (no standalone partition repo — user decision 2026-12-28):
+- **1947 Indian Independence Act, Mountbatten Plan instruments, and the boundary commissions** — \PENDING_PRIMARY_SOURCE- **United Kingdom terminating-role and partition administration record** — \PENDING_PRIMARY_SOURCE- **GB-dimension cross-refs:** \sia-gb-palestine\ (Mandate legacy), \sia-gb-rohingya\ (colonial migration legacy)
 
 ## Guardrails (non-negotiable)
 

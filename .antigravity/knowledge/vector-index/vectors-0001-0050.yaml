@@ -1,0 +1,35 @@
+# Vector index — SKELETONS derived 1:1 from README historical anchors. Zero asserted
+# content: every vector is PENDING_PRIMARY_SOURCE with null source hash. Upgrade only
+# via Phase F capture + Phase G citation population under
+# NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT.
+campaign: asia-pk-azad-kashmir-gilgit-baltistan-master-litigation
+generated_at: 2026-12-28T21:22:56Z
+vectors:
+  - vector_id: BAL-VEC-0001
+    title: "1947-48 conflict and the Azad Kashmir administration formation (verify dates)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
+  - vector_id: BAL-VEC-0002
+    title: "UN-referenced plebiscite condition history (verify instruments)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
+  - vector_id: BAL-VEC-0003
+    title: "Gilgit-Baltistan's unsettled constitutional status (verify current framework)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
+  - vector_id: BAL-VEC-0004
+    title: "Political detention and disappearance reporting in Pakistan-administered Kashmir (verify)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
